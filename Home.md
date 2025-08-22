@@ -18,4 +18,4 @@ Django on Python-pohjainen kehitysympäristö Web-sovellusten tekemiseen. Django
 ## PostgreSQL
 PostgreSQL on relaatio- ja tapahtumankäsittelytietokantapalvelin, joka tukee useita eri ohjelmointikieliä. Se toimii useiden eri sovellusten tietovarastona ja siihen on saatavilla monia laajennuksia, kuten **PostGIS**, joka on yleisin paikkatietojen käsittelyyn käytetty työkalu.
 
-![NAT](https://github.com/marktulo/Django-Debian/blob/main/docs/Pictures/NAT.drawio.png)
+![Staattinen NAT-palvelu](https://github.com/marktulo/Django-Debian/blob/main/docs/Pictures/NAT.drawio.png)
