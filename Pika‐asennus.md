@@ -67,6 +67,6 @@ Kloonaa **Githubista** sovelluksen repositorio:
 git clone https://github.com/dildorababaerova/varasto
 ```
 Siirry `varasto`-hakemistoon:
-```
+```python
 cd varasto
 ```
