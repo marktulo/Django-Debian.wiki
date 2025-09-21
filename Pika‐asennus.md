@@ -55,7 +55,8 @@ GRANT ALL PRIVILEGES ON DATABASE varasto TO postgres;
 ```
 Poistu tulkista ja palaa takaisin ensimmäiseksi käyttäjäksi:
 
-```
+```python
+
 \q
 exit
 exit
