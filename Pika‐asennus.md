@@ -176,4 +176,42 @@ WantedBy=multi-user.target
 ```
 Tallenna muutokset `ctrl`+`o`, `enter`, `ctrl`+`x`
 
+## NGINX-konfiguraatio
+Siirry hakemistoon `/etc/nginx/sites-enabled/`:
+```
+cd /etc/nginx/sites-enabled/
+```
+Muokkaa tiedostoa `default`:
+```
+sudo nano default
+```
+Muokkaa oletussivun lataus `location /` muotoon:
+```
+        # Redirect home to Gunicorn server's socket defined in etc/systemd/system/gunicorn.sock
+	location / {
+        	include proxy_params;
+        	proxy_pass http://unix:/run/gunicorn.sock;
+    	}
+```
+Luo määritys staattisille tiedostoille:
+```
+        # Redirect path to static files to correct directory
+        location /static/ {
+                alias /home/mikav/varasto/staticfiles/;
+        }
+```
+Tallenna muutokset `ctrl`+`o`, `enter`, `ctrl`+`x`
 
+Anna tarvittavat oikeudet ensimmäisen käyttäjän kotihakemistoon:
+```
+sudo chmod 711 /home/mikav
+```
+Anna tarvittavat oikeudet ensimmäisen käyttäjän varastohakemistoon:
+```
+sudo chmod 711 /home/mikav
+```
+Anna tarvittavat oikeudet ensimmäisen staattisiin tiedostoihin:
+```
+sudo chmod 755 /home/mikav/varasto/staticfiles
+```
+Käynnistä kone uudelleen ja testaa toimivatko sivut oikein.
