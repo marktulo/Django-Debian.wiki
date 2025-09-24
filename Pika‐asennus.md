@@ -55,7 +55,6 @@ GRANT ALL PRIVILEGES ON DATABASE varasto TO postgres;
 ```
 Poistu tulkista ja palaa takaisin ensimmäiseksi käyttäjäksi:
 ```
-
 \q
 exit
 exit
@@ -112,5 +111,69 @@ Asenna Gunicorn-palvelin:
 ```
 pip install gunicorn
 ```
+## Palveluiden automaattinen käynnistys
+
+Siirry hakemistoon `/etc/systemd/system/`
+```
+cd /etc/systemd/system/
+```
+Luo tiedosto `gunicorn.socket`:
+```
+sudo nano gunicorn.socket
+```
+Lisää tiedostoon seuraavat rivit:
+```
+[Unit]
+Description=gunicorn socket
+
+[Socket]
+ListenStream=/run/gunicorn.sock
+# Our service won't need permissions for the socket, since it
+# inherits the file descriptor by socket activation.
+# Only the nginx daemon will need access to the socket:
+SocketUser=www-data
+SocketGroup=www-data
+# Once the user/group is correct, restrict the permissions:
+SocketMode=0660
+
+[Install]
+WantedBy=sockets.target
+```
+Tallenna muutokset `ctrl`+`o`, `enter`, `ctrl`+`x`
+
+Luo tiedosto `gunicorn.service`
+```
+sudo nano gunicorn.servicesudo nano gunicorn.service
+```
+Lisää tiedostoon seuraavat rivit:
+```
+[Unit]
+Description=gunicorn daemon
+Requires=gunicorn.socket
+After=network.target
+
+[Service]
+# gunicorn can let systemd know when it is ready
+Type=notify
+NotifyAccess=main
+# the specific user that our service will run as
+User=mikav
+Group=mikav
+# this user can be transiently created by systemd
+# DynamicUser=true
+RuntimeDirectory=varasto
+WorkingDirectory=/home/mikav/varasto
+ExecStart=/home/mikav/varasto/.venv/bin/gunicorn order_from_stock.wsgi
+ExecReload=/bin/kill -s HUP $MAINPID
+KillMode=mixed
+TimeoutStopSec=5
+PrivateTmp=true
+# if your app does not need administrative capabilities, let systemd know
+# ProtectSystem=strict
+
+[Install]
+WantedBy=multi-user.target
+```
+Tallenna muutokset `ctrl`+`o`, `enter`, `ctrl`+`x`
 
 
