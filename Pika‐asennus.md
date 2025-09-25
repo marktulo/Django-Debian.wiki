@@ -147,7 +147,7 @@ Tallenna muutokset `ctrl`+`o`, `enter`, `ctrl`+`x`
 
 Luo tiedosto `gunicorn.service`
 ```
-sudo nano gunicorn.servicesudo nano gunicorn.service
+sudo nano gunicorn.service
 ```
 Lisää tiedostoon seuraavat rivit:
 ```
