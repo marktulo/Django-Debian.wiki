@@ -200,21 +200,21 @@ Luo määritys staattisille tiedostoille:
 ```
         # Redirect path to static files to correct directory
         location /static/ {
-                alias /home/mikav/varasto/staticfiles/;
+                alias /home/user/varasto/staticfiles/;
         }
 ```
 Tallenna muutokset `ctrl`+`o`, `enter`, `ctrl`+`x`
 
 Anna tarvittavat oikeudet ensimmäisen käyttäjän kotihakemistoon:
 ```
-sudo chmod 711 /home/mikav
+sudo chmod 711 /home/user
 ```
 Anna tarvittavat oikeudet ensimmäisen käyttäjän varastohakemistoon:
 ```
-sudo chmod 711 /home/mikav/varasto
+sudo chmod 711 /home/user/varasto
 ```
 Anna tarvittavat oikeudet ensimmäisen staattisiin tiedostoihin:
 ```
-sudo chmod 755 /home/mikav/varasto/staticfiles
+sudo chmod 755 /home/user/varasto/staticfiles
 ```
 Käynnistä kone uudelleen ja testaa toimivatko sivut oikein.
