@@ -211,7 +211,7 @@ sudo chmod 711 /home/mikav
 ```
 Anna tarvittavat oikeudet ensimmäisen käyttäjän varastohakemistoon:
 ```
-sudo chmod 711 /home/mikav
+sudo chmod 711 /home/mikav/varasto
 ```
 Anna tarvittavat oikeudet ensimmäisen staattisiin tiedostoihin:
 ```
