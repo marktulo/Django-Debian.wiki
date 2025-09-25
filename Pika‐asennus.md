@@ -90,7 +90,7 @@ pip install -r requirements.txt
 ```
 Avaa `.env`-tiedosto nano editorilla:
 ```
-nano.env
+nano .env
 ```
 Tee tiedostoon seuraavat asetukset:
 ```
