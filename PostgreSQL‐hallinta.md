@@ -4,7 +4,7 @@ Jotta pääkäyttäjät pääsevät hallitsemaan PostgreSQL-palvelinta verkkoyht
 
 ## postgresql.conf
 
-Tiedostoon lisätään rivi listen_addresses otsikon Connections and authentication alle:
+Tiedostoon lisätään rivi `listen_addresses` otsikon Connections and authentication alle:
 
 ```
 #------------------------------------------------------------------------------
