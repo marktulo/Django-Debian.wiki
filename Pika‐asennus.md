@@ -202,7 +202,7 @@ Muokkaa oletussivun lataus `location /` muotoon:
     	}
 ```
 Luo määritys staattisille tiedostoille:
-```
+```shell
         # Redirect path to static files to correct directory
         location /static/ {
                 alias /home/user/varasto/staticfiles/;
