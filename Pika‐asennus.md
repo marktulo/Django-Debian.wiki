@@ -54,7 +54,7 @@ ALTER DATABASE varasto OWNER TO stockuser;
 GRANT ALL PRIVILEGES ON DATABASE varasto TO postgres;
 ```
 Poistu tulkista ja palaa takaisin ensimmäiseksi käyttäjäksi:
-```shell
+```
 \q
 ```
 ```shell
