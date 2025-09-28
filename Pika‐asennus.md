@@ -71,7 +71,7 @@ Kloonaa **Githubista** sovelluksen repositorio:
 git clone https://github.com/dildorababaerova/varasto
 ```
 Siirry `varasto`-hakemistoon:
-```
+```shell
 cd varasto
 ```
 ## Virtuaaliympäristön luonti
@@ -80,7 +80,7 @@ Luo Python-virtuaaliympäristö:
 python3 -m venv .venv
 ```
 Aktivoi virtuaaliympäristö:
-```
+```shell
 source .venv/bin/activate
 ```
 ## Django
@@ -187,7 +187,7 @@ sudo systemctl enable --now gunicorn.socket
 
 ## NGINX-konfiguraatio
 Siirry hakemistoon `/etc/nginx/sites-enabled/`:
-```
+```shell
 cd /etc/nginx/sites-enabled/
 ```
 Muokkaa tiedostoa `default`:
