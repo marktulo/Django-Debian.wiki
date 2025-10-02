@@ -64,3 +64,6 @@ Tietokantojen käsittelyä ja datan syöttämistä varten asennetaan **DBeaver C
 4. Lisää ladattu ajuri (se kannattaa kopioida omaan hakemistoon, esim. `C:\JDBC`
 
 Tallenna asetukset ja testaa yhteyden toiminta.
+
+# SQL Power Architect
+Sovellusta voidaan käyttää tietokantojen suunnitteluun ja luomiseen eri valmistajien tietokantapalvelimiin. Sovelluksen voi ladata
