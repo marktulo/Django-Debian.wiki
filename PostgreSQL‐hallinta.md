@@ -66,7 +66,7 @@ Tietokantojen käsittelyä ja datan syöttämistä varten asennetaan **DBeaver C
 Tallenna asetukset ja testaa yhteyden toiminta.
 
 # SQL Power Architect
-Tietokantojen taulujen suunnitteluun ja luontiskriptien tekemiseen voi käyttää SQL Power Architect -sovellusta. Sen voi ladata [Best of BI:n sivustolta] (https://bestofbi.com/architect-download/). Seuraavassa kuvassa on sovelluksen avulla suunniteltu laiterekisteri.
+Tietokantojen taulujen suunnitteluun ja luontiskriptien tekemiseen voi käyttää SQL Power Architect -sovellusta. Sen voi ladata [Best of BI:n sivustolta](https://bestofbi.com/architect-download/). Seuraavassa kuvassa on sovelluksen avulla suunniteltu laiterekisteri.
 
 <img width="1009" height="613" alt="image" src="https://github.com/user-attachments/assets/9e28c7a7-15b8-49d7-9866-767f1d20c92a" />
 
