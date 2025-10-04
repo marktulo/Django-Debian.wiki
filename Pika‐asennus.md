@@ -118,7 +118,7 @@ pip install gunicorn
 ## Palveluiden automaattinen käynnistys
 
 Siirry hakemistoon `/etc/systemd/system/`
-```
+```shell
 cd /etc/systemd/system/
 ```
 Luo tiedosto `gunicorn.socket`:
